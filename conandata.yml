@@ -1,0 +1,9 @@
+patches:
+  '72.1':
+  - patch_file: patches/0001-69.1-fix-mingw.patch
+sources:
+  '72.1':
+    sha256: a2d2d38217092a7ed56635e34467f92f976b370e20182ad325edea6681a71d68
+    url: 
+    - - http://conanstorage.arccn.ru/_storage/icu/icu4c-72_1-src.tgz
+    - https://github.com/unicode-org/icu/releases/download/release-72-1/icu4c-72_1-src.tgz
